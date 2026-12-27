@@ -4,7 +4,10 @@
     "10774404111": {
       "criador": 11725859076,
       "personagens": {
-        "ativo": false
+        "ativo": true,
+        "membros": [
+          2045549910
+        ]
       },
       "gangues": {
         "TMG": {
