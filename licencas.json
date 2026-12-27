@@ -1,0 +1,33 @@
+{
+  "versao": 1,
+  "experiencias": {
+    "10774404111": {
+      "criador": 11725859076,
+      "personagens": {
+        "ativo": false
+      },
+      "gangues": {
+        "TMG": {
+          "ativo": true,
+          "lider": 2045549910,
+          "membros": []
+        },
+        "G2": {
+          "ativo": false,
+          "lider": 0,
+          "membros": []
+        },
+        "G3": {
+          "ativo": false,
+          "lider": 0,
+          "membros": []
+        },
+        "G4": {
+          "ativo": false,
+          "lider": 0,
+          "membros": []
+        }
+      }
+    }
+  }
+}
